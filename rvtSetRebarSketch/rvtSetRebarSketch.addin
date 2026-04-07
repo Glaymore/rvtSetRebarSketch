@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<AddInId>d60d5e86-28d7-4352-878f-28aeb63ed0c3</AddInId>
+		<Name>rvtSetRebarSketch</Name>
+		<Assembly>rvtSetRebarSketch.dll</Assembly>
+		<FullClassName>rvtSetRebarSketch.rvtSetRebarSketchApp</FullClassName>
+		<VendorId>Kamentsev</VendorId>
+		<VendorDescription>BIM/Kamentsev</VendorDescription>
+		<Version>1.0</Version>
+	</AddIn>
+</RevitAddIns>
